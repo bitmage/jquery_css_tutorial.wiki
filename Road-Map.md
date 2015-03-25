@@ -7,6 +7,7 @@
 
 * Add a stage to the main demo (just an image tag, with a preset height and width)
 * Add instructions to add buttons, add images, and swap out the images on the stage when buttons are pressed.
+* Document publish process to github pages.
 
 # What if?
 
